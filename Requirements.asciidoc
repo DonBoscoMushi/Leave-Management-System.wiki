@@ -15,8 +15,11 @@ Functinal requirements
 6.The system should be able to allow the user to view the leave request step by step execution by the organisation 
 
 7.The system should be able to allow the user to attach a file for more elaboration for the leave request if any.
+
 8.The system should provide leave approval and availability
+
 9. The system should be able to show leave history
+
 10.The system should be able to track staff's and other employee's records 
 
 
@@ -25,4 +28,3 @@ Non Function Requirements
 1. The interface should not load more than 5 sec
 2. The system should not consume alot of memory
 3. Access to various subsystems should be protected according to user roles eg. managers, and other staffs
-1.
