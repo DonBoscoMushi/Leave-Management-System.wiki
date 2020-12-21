@@ -1,0 +1,7 @@
+The list of functional and non functional requirements
+
+Functinal requirements
+
+1.The system should allow the users to register/sign up in the system.
+
+2.The system should be able to automatically validate users during the sign in to access the system
