@@ -9,3 +9,9 @@ Functinal requirements
 3.The system should be able to allow the user to write a statement for the leave request.
 
 4The system should be able to allow the user to receive feedback on the posted leave request.
+
+5.The system should be able to allow the user to receive a feedback on the posted leave request
+
+6.The system should be able to allow the user to view the leave request step by step execution by the organisation 
+
+7. The system should be able to allow the user to attach a file for more elaboration for the leave request if any.
