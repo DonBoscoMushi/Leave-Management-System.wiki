@@ -1,6 +1,6 @@
-The list of functional and non-functional requirements
+The list of functional and non-functional requirements;
 
-Functional requirements
+Functional requirements;
 
 1.The system should allow the users to register/sign up in the system.
 
@@ -10,51 +10,51 @@ Functional requirements
 
 4.The system should be able to allow the user to receive feedback on the posted leave request.
 
-5.The system should be able to allow the user to receive feedback on the posted leave request
+5.The system should be able to allow the user to receive feedback on the posted leave request.
 
-6.The system should be able to allow the user to view the leave request step by step execution by the organization 
+6.The system should be able to allow the user to view the leave request step by step execution by the organization. 
 
 7.The system should be able to allow the user to attach a file for more elaboration for the leave request if any.
 
-8.The system should provide leave approval and availability
+8.The system should provide leave approval and availability.
 
-9. The system should be able to show leave history
+9. The system should be able to show leave history.
 
-10.The system should be able to track staff's and other employee's records 
+10.The system should be able to track staff's and other employee's records. 
 
-11.The system should be able to allow the user to write their statement for their leave request
+11.The system should be able to allow the user to write their statement for their leave request.
 
 12.The system should be able to provide an interactive user interface to the user.
 
-13.The system should be able to provide notification to the user for any new leave request
+13.The system should be able to provide notification to the user for any new leave request.
 
-14.The system should be able to allow the user to log out from the system
+14.The system should be able to allow the user to log out from the system.
 
-15.The system should be able to allow the user to retrieve any leave request that is submitted 
+15.The system should be able to allow the user to retrieve any leave request that is submitted. 
 
 
-Non Function Requirements
+Non Function Requirements;
 
-1. The interface should not take more than 5 sec
+1. The interface should not take more than 5 sec.
 
-2. The system should not consume a lot of memory
+2. The system should not consume a lot of memory.
 
-3. Access to various subsystems should be protected according to user roles eg. managers, and other staffs
+3. Access to various subsystems should be protected according to user roles eg. managers, and other staffs.
 
-4. The system privacy of information should be audited
+4. The system privacy of information should be audited.
 
-5. System should be accessible across all internet enables devices that support web browsers
+5. System should be accessible across all internet enables devices that support web browsers.
 
-6. The system should be well documented
+6. The system should be well documented.
 
-7. The system should have an uptime of 99%
+7. The system should have an uptime of 99%.
  
-8. The data should be secured and not accessible by non-authorised users
+8. The data should be secured and not accessible by non-authorised users.
 
 9. The system should allow a maximum of 10 users.
 
-10. The system should be available in 24 hours
+10. The system should be available in 24 hours.
 
 11. The system should interact with the user in maximum of 10 minutes.
 
-12. The system should be able to integrate with other existing system
+12. The system should be able to integrate with other existing system.
