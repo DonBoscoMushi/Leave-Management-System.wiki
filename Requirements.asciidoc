@@ -50,3 +50,11 @@ Non Function Requirements
 7. The system should have an uptime of 99%
  
 8. The data should be secured and not accessible by non-authorised users
+
+9. The system should allow a maximum of 10 users.
+
+10. The system should be available in 24 hours
+
+11. The system should interact with the user in maximum of 10 minutes.
+
+12. The system should be able to integrate with other existing system
