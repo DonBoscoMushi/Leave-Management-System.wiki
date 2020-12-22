@@ -18,7 +18,7 @@ Functional requirements;
 
 8.The system should provide leave approval and availability.
 
-9. The system should be able to show leave history.
+9.The system should be able to show leave history.
 
 10.The system should be able to track staff's and other employee's records. 
 
