@@ -22,6 +22,16 @@ Functinal requirements
 
 10.The system should be able to track staff's and other employee's records 
 
+11.The system should be able to allow the user to write the their statement for their leave request
+
+12.The system should be able to provide an interactive user interface to the user.
+
+13.The system should be able to provide notification to the user for any new leave request
+
+14.The system should be able to allow the user to log out from the system
+
+15.The system should be able to allow the user to retrieve any leave request that is submitted 
+
 
 Non Function Requirements
 
