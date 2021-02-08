@@ -11,5 +11,5 @@ Below is the list of activities performed;
 
 | sn  | Activity |
 | ------------- | ------------- |
+|1| [PROJECT PROPOSAL](https://github.com/DonBoscoMushi/Leave-Management-System/blob/main/Leave%20Database.png)  |
 |1| [erd](https://github.com/DonBoscoMushi/Leave-Management-System/blob/main/Leave%20Database.png)  |
-
