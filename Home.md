@@ -12,4 +12,6 @@ Below is the list of activities performed;
 | sn  | Activity |
 | ------------- | ------------- |
 |1| [PROJECT PROPOSAL](https://github.com/DonBoscoMushi/Leave-Management-System/blob/main/README.md)  |
-|2| [erd](https://github.com/DonBoscoMushi/Leave-Management-System/blob/main/Leave%20Database.png)  |
+|2| [FUNCTIONAL REQUIREMENT](https://github.com/DonBoscoMushi/Leave-Management-System/blob/main/README.md)  |
+|3| [NON-FUNCTIONAL REQUIREMENT](https://github.com/DonBoscoMushi/Leave-Management-System/blob/main/README.md)  |
+|4| [ERD](https://github.com/DonBoscoMushi/Leave-Management-System/blob/main/Leave%20Database.png)  |
