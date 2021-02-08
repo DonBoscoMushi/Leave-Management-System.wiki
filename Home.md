@@ -7,6 +7,7 @@ At some point in our lives we may need to ask for a permit or to request a leave
 
 ***
 ## **TABLE OF CONTENT**
+Below is the list of activities performed;
 
 | sn  | Activity |
 | ------------- | ------------- |
