@@ -1,5 +1,9 @@
-Welcome to the Leave-Management-System wiki!
 
+**LEAVE MANAGEMENT SYSTEM**
+
+***
+**INTRODUCTION**
+At some point in our lives we may need to ask for a permit or to request a leave of absence from work. The leave permission maybe for a number of reasons such as a doctor’s appointment, vacation, health issues (illness), family issues, loss of loved ones, birth of a child, relief from excessive job and other more reasons. Afterall we are all humans. The aim of this project is to create a leave management system for university of Dar Es Salaam that can be used by both students and staff that will help to clear any mis confusion of the validity of any leave. 
 
 | sn  | Activity |
 | ------------- | ------------- |
