@@ -14,4 +14,8 @@ Below is the list of activities performed;
 |1| [PROJECT PROPOSAL](https://github.com/DonBoscoMushi/Leave-Management-System/blob/main/README.md)  |
 |2| [FUNCTIONAL REQUIREMENT](https://github.com/DonBoscoMushi/Leave-Management-System/blob/main/FUNCTIONAL%20REQUIREMENT)  |
 |3| [NON-FUNCTIONAL REQUIREMENT](https://github.com/DonBoscoMushi/Leave-Management-System/blob/main/NON-FUNCTIONAL%20REQUIREMENT)  |
-|4| [ERD](https://github.com/DonBoscoMushi/Leave-Management-System/blob/main/Leave%20Database.png)  |
+|4| [USE CASE DIAGRAM](https://github.com/DonBoscoMushi/Leave-Management-System/blob/main/Documentation/leave%20management.png)  |
+|5| [UML CLASS DIAGRAM](https://github.com/DonBoscoMushi/Leave-Management-System/blob/main/Documentation/Leave%20Database.png)  |
+|6| [TASK OF THE PROJECT](https://github.com/DonBoscoMushi/Leave-Management-System/blob/main/Documentation/Tasks)  |
+|7| [RISK MANAGEMENT](https://github.com/DonBoscoMushi/Leave-Management-System/blob/main/Documentation/RISK%20MANAGEMENT%20FOR%20THE%20LEAVE%20MANAGEMENT%20SYSTEM.docx)  |
+|8| [FULL FEATURE LIST](https://github.com/DonBoscoMushi/Leave-Management-System/blob/main/Documentation/Full-feature-list)  |
