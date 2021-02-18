@@ -19,3 +19,4 @@ Below is the list of activities performed;
 |6| [TASK OF THE PROJECT](https://github.com/DonBoscoMushi/Leave-Management-System/blob/main/Documentation/Tasks)  |
 |7| [RISK MANAGEMENT](https://github.com/DonBoscoMushi/Leave-Management-System/blob/main/Documentation/RISK%20MANAGEMENT%20FOR%20THE%20LEAVE%20MANAGEMENT%20SYSTEM.docx)  |
 |8| [FULL FEATURE LIST](https://github.com/DonBoscoMushi/Leave-Management-System/blob/main/Documentation/Full-feature-list)  |
+|9| [WORK PLAN](https://github.com/DonBoscoMushi/Leave-Management-System/blob/main/Documentation/workplan%20leave%20management.pdf)  |
