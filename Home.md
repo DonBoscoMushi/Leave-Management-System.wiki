@@ -9,7 +9,7 @@ At some point in our lives we may need to ask for a permit or to request a leave
 ## **TABLE OF CONTENT**
 Below is the list of activities performed;
 
-| sn  | Activity |
+| s/no:  | Activities |
 | ------------- | ------------- |
 |1| [PROJECT PROPOSAL](https://github.com/DonBoscoMushi/Leave-Management-System/blob/main/README.md)  |
 |2| [FUNCTIONAL REQUIREMENT](https://github.com/DonBoscoMushi/Leave-Management-System/blob/main/FUNCTIONAL%20REQUIREMENT)  |
